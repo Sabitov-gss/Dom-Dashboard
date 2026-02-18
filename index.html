@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+     <header>
+        <H1> DOM практика Dashboard Sabitov Aktilek</H1>
+    </header>
+
+    <section id="Dom1" class="Dom1"> 
+        <h2>Dom 1: Элементтер менен иштоо</h2>
+        <p id="dom1-text">Бул текст Dom арыкылуу озгортулот</p>
+        <button id="change-text">Текстти озгортуу</button>
+ </section>
+
+<section id="search-calculator" class="calculator">
+    <h2>Поиск жана калькулятор</h2>
+    <input type="text" id="search-input" placeholder="Издоо">
+    <ul id="search-list">
+        <li>apple</li>
+        <li>banana</li>
+        <li>cherry</li>
+    </ul>
+
+<input type="number" id="num1" placeholder="сан1">
+<br>
+<input type="number" id="num2" placeholder="сан2">
+<br>
+<button id="calcBtn">Сумма эсептее</button>
+
+<h3>Жыйынтык: <span id="result">0</span></h3>
+
+
+</section>
+
+<div class="container" >
+    <h1>DOM 3: Текст редактор</h1>
+
+    <textarea id="textInput">Бул текстти өзгөртсө болот</textarea>
+    <button onclick="saveText()">Сактоо</button>
+
+    <div class="result">
+      Сакталган текст: <span id="output"></span>
+    </div>
+  </div>
+
+  <div class="DOM4">
+<h2>DOM4: SetAttribute & GetAttribute</h2>
+<img id="playerImage" src="https://i.pinimg.com/474x/bf/23/e3/bf23e3ebd21932b7088e96cc986abec4.jpg" alt="Футболист" width="200">
+<br><br>
+<button id="changeImageBtn">Сүрөтү алмаштыруу</button>
+</div>
+
+<div class="dom5">
+<h2>DOM5: createElement & prepend</h2>
+<input type="text" id="input" placeholder="Жаңы элемент жаз">
+<button id="addBtn">Кошуу</button>
+<ul id="list">
+  <li>Элемент 1</li>
+  <li>Элемент 2</li>
+</ul>
+</div>
+
+
+    <script src="./script.js"></script>
+</body>
+</html> 

@@ -1,0 +1,87 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgb(129, 129, 129);
+}
+
+header{
+    text-align: center;
+    margin-bottom: 30px;
+    color: rgb(141, 32, 32);
+    background-color: rgba(26, 170, 214, 0.537);
+    border-radius: 20px;
+}
+
+section{
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 2px solid wheat;
+    border-radius: 10px;
+}
+
+input,
+textarea,
+button{
+    margin: 5px 0;
+    padding: 5px;
+}
+
+.container {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 30px;
+      max-width: 900px;
+      background-color: rgba(26, 170, 214, 0.537) ;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    textarea {
+      width: 300px;
+      height: 80px;
+      font-size: 16px;
+      padding: 10px;
+      vertical-align: middle;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+
+    .result {
+      margin-top: 25px;
+      font-size: 20px;
+    }
+
+    .Dom1{
+        background-color: rgba(26, 170, 214, 0.537);
+    }
+
+    .calculator{
+         background-color: rgba(26, 170, 214, 0.537);
+    }
+
+    .DOM4{
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 30px;
+      max-width: 900px;
+      background-color: rgba(26, 170, 214, 0.537); 
+      margin-top: 50px;
+    }
+
+    .dom5{
+        border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 30px;
+      max-width: 900px;
+      background-color: rgba(26, 170, 214, 0.537); 
+      margin-top: 50px;
+    }
